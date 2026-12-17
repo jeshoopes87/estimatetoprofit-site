@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Estimate to Profit: estimates, job costing and crew time clock for contractors</title>
-<meta name="description" content="Build estimates with your real overhead in them, track receipts and crew hours on every job, and see what each job actually made. 14-day free trial, no card needed.">
+<meta name="description" content="Build estimates with your real overhead in them, track receipts and crew hours on every job, and see what each job actually made. 14-day free trial, no card needed. Founders pay $1 a month for their first 6 months.">
 <meta name="theme-color" content="#1f6b4a">
 <link rel="canonical" href="https://estimatetoprofit.com/">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
@@ -136,6 +136,7 @@ section.band{padding:88px 0}
 .tier b{display:block;font-size:1.08rem}
 .tier span{color:var(--muted)}
 .tier.first{background:#eef5f0}
+.tier .after{display:block;font-size:.82rem;font-weight:700;color:#1f6b4a;margin-bottom:2px}
 .price ul{margin:18px 0 26px;padding-left:20px}
 .price li+li{margin-top:6px}
 .spots{margin-top:14px;font-size:.95rem;color:var(--muted)}
@@ -258,10 +259,11 @@ document.addEventListener("DOMContentLoaded", function () {
 <section class="band dark" id="pricing">
   <div class="wrap price">
     <div>
-      <h2>Founder's pricing: you pick</h2>
-      <p class="intro" style="margin-bottom:18px">The first 100 companies to subscribe choose what they pay, and keep that price for as long as they stay. Every price gets the whole app. After the first 100, plans start at $20 a month.</p>
+      <h2>Founder special: $1 a month for 6 months</h2>
+      <p class="intro" style="margin-bottom:18px">The first 100 companies to subscribe pay just $1 a month for their first 6 months. After that you pay the founder's price you picked, locked in for as long as you stay. Every price gets the whole app. After the first 100, plans start at $20 a month.</p>
       <ul>
         <li>14-day free trial, no card needed</li>
+        <li>Then $1 a month for 6 months</li>
         <li>Unlimited crew, jobs and estimates</li>
         <li>Cancel anytime. If you stop paying, your data stays saved and viewable.</li>
       </ul>
@@ -269,9 +271,9 @@ document.addEventListener("DOMContentLoaded", function () {
       <p class="spots">Open to businesses in Idaho, Utah, Wyoming and Montana for now.</p>
     </div>
     <div class="tiers" style="color:var(--ink)">
-      <div class="tier first"><div class="amt">$10<small>/mo</small></div><div><b>Founder's Price</b><span>Everything in the app, locked in for good.</span></div></div>
-      <div class="tier"><div class="amt">$15<small>/mo</small></div><div><b>Founder's Plus</b><span>Same app. Helps fund new features sooner.</span></div></div>
-      <div class="tier"><div class="amt">$25<small>/mo</small></div><div><b>Founder's Partner</b><span>Same app. For businesses it has really helped.</span></div></div>
+      <div class="tier first"><div class="amt">$10<small>/mo</small></div><div><span class="after">after 6 months at $1</span><b>Founder's Price</b><span>Everything in the app, locked in for good.</span></div></div>
+      <div class="tier"><div class="amt">$15<small>/mo</small></div><div><span class="after">after 6 months at $1</span><b>Founder's Plus</b><span>Same app. Helps fund new features sooner.</span></div></div>
+      <div class="tier"><div class="amt">$25<small>/mo</small></div><div><span class="after">after 6 months at $1</span><b>Founder's Partner</b><span>Same app. For businesses it has really helped.</span></div></div>
     </div>
   </div>
 </section>
